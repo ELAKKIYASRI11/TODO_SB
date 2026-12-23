@@ -56,21 +56,30 @@ Example task:
   "completion": false
 }
 ```
-
 ## Project structure
 
 ```
-src/main/java/org/example/
-  App.java              Entry point
-  Task.java             Entity (table: alert)
-  TaskRepository.java   Data access
-  TaskService.java      Business logic
-  TaskController.java   REST endpoints
-src/main/resources/
-  application.properties
-  static/index.html     Front end
+TODO_SB/
+├── pom.xml                        Maven dependencies and build
+├── README.md
+├── .gitignore
+└── src/
+    ├── main/
+    │   ├── java/org/example/
+    │   │   ├── App.java             Entry point
+    │   │   ├── Task.java            Entity (table: alert)
+    │   │   ├── TaskRepository.java  Data access
+    │   │   ├── TaskService.java     Business logic
+    │   │   └── TaskController.java  REST endpoints
+    │   └── resources/
+    │       ├── application.properties  Database settings
+    │       ├── Springconfig.xml        Spring XML configuration
+    │       └── static/index.html       Front end
+    └── test/java/org/example/
+        └── AppTest.java             Tests
 ```
 
-<img width="437" height="316" alt="image" src="https://github.com/user-attachments/assets/552083da-e1cd-45b3-a16d-3be294102dbe" />
-<img width="301" height="209" alt="image" src="https://github.com/user-attachments/assets/8fcd64b1-9c22-42ec-8c7d-b6089d1f2d1d" />
+## Screenshots
 
+<img width="437" height="316" alt="Todo app screenshot" src="https://github.com/user-attachments/assets/552083da-e1cd-45b3-a16d-3be294102dbe" />
+<img width="437" height="316" alt="Todo app screenshot" src="https://github.com/user-attachments/assets/8fcd64b1-9c22-42ec-8c7d-b6089d1f2d1d" />
