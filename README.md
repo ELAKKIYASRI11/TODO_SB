@@ -71,4 +71,6 @@ src/main/resources/
   static/index.html     Front end
 ```
 
-<img width="391" height="341" alt="Screenshot 2026-12-23 113839" src="https://github.com/user-attachments/assets/59c148d7-c770-4fb8-ba9c-9eb1f6adb26b" />
+<img width="437" height="316" alt="image" src="https://github.com/user-attachments/assets/552083da-e1cd-45b3-a16d-3be294102dbe" />
+<img width="301" height="209" alt="image" src="https://github.com/user-attachments/assets/8fcd64b1-9c22-42ec-8c7d-b6089d1f2d1d" />
+
